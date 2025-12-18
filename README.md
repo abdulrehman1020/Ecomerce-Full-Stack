@@ -1,8 +1,6 @@
-# Mini E-Commerce Module
+# E-Commerce Full Stack
 
 A full-stack e-commerce application built with **Next.js**, **Express.js (TypeScript)**, and **MongoDB**.
-
-![Project Screenshot](./screenshots/product-listing.png)
 
 ## 🚀 Features
 
